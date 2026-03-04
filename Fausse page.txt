@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="fr">
+	</head>
+ 	<body>
+		<h1>ERREUR 404</h1>
+		<h2>Vous vous êtes fait avoir</h2>
+		<h3>Bahahahaha</h3>
+		<img src="funny.jpg">
+</body>
+</html>
